@@ -1,0 +1,7 @@
+/* One primary hero action and a quiet booking link. */
+.hero .actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.hero .hero-booking{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 0;background:transparent;border:0;border-bottom:1px solid #d2b47a88;border-radius:0;color:#f3eee6;font:500 16px var(--sans);cursor:pointer;white-space:nowrap;text-decoration:none}
+.hero .hero-booking:hover{color:#e9d1a2;border-bottom-color:#e9d1a2}
+.hero .hero-booking:focus-visible{outline:2px solid #d2b47a;outline-offset:5px}
+.exterior-copy .tour-open{position:static;display:inline-flex;align-items:center;gap:8px;margin-top:22px;margin-inline-start:16px;transform:none}
+@media(max-width:600px){.hero .actions{gap:20px}.hero .actions>.button{width:auto;flex:none}.hero .hero-booking{font-size:15px}.exterior-copy .tour-open{margin-inline-start:0;display:flex;width:fit-content}}
